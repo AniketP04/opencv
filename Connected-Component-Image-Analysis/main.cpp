@@ -240,7 +240,7 @@ int main(int argc, const char** argv)
 		threshold(img_no_light, img_thr, 30, 255, THRESH_BINARY);
 	}
 	else {
-		threshold(img_no_light, img_thr, 140, 255, THRESH_BINARY_INV);
+		threshold(img_no_light, img_thr, 125, 255, THRESH_BINARY_INV);
 	}
 
 	imshow("Threshold", img_thr);
